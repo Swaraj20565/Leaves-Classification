@@ -46,3 +46,6 @@ Thumbs.db
 
 # Runs directory (training outputs)
 runs/
+
+# VS Code
+.history/
